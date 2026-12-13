@@ -1,0 +1,18 @@
+[package]
+name = "wifiqrgen"
+version = "0.1.0"
+edition = "2021"
+description = "Generate scannable Wi-Fi QR codes directly in your terminal using NetworkManager"
+license = "MIT"
+repository = "https://github.com/by3lish/wifiqrgen"
+readme = "README.md"
+keywords = ["wifi", "qr", "qrcode", "nmcli", "cli"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+qrcode = { version = "0.14.1", default-features = false }
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
